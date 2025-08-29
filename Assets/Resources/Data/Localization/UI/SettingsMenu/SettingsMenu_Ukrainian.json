@@ -1,0 +1,25 @@
+{
+    "Lines": [
+        {
+            "Key": "SETTINGS_TITLE",
+            "Value": "Налаштування"
+        },
+        {
+            "Key": "SETTINGS_RESOLUTION",
+            "Value": "Роздільча здатність"
+        },
+        {
+            "Key": "SETTINGS_WINDOW_MODE",
+            "Value": "Віконний режим"
+        },
+        {
+            "Key": "SETTINGS_LANGUAGE",
+            "Value": "Мова"
+        },
+        {
+            "Key": "BACK",
+            "Value": "Назад"
+        }
+    ],
+    "SystemLanguage": 38
+}

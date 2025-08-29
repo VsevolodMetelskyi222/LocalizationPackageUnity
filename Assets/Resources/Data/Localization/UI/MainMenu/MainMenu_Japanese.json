@@ -1,0 +1,29 @@
+{
+    "Lines": [
+        {
+            "Key": "NEW_GAME",
+            "Value": "はじめから"
+        },
+        {
+            "Key": "LOAD_GAME",
+            "Value": "ロード"
+        },
+        {
+            "Key": "SAVE_GAME",
+            "Value": "セーブ"
+        },
+        {
+            "Key": "OPTIONS_MENU",
+            "Value": "設定"
+        },
+        {
+            "Key": "CREDITS_MENU",
+            "Value": "クレジット"
+        },
+        {
+            "Key": "EXIT_GAME",
+            "Value": "終了"
+        }
+    ],
+    "SystemLanguage": 22
+}

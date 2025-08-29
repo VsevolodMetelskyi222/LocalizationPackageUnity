@@ -1,0 +1,25 @@
+{
+    "Lines": [
+        {
+            "Key": "SETTINGS_TITLE",
+            "Value": "Настройки"
+        },
+        {
+            "Key": "SETTINGS_RESOLUTION",
+            "Value": "Разрешение"
+        },
+        {
+            "Key": "SETTINGS_WINDOW_MODE",
+            "Value": "Оконный режим"
+        },
+        {
+            "Key": "SETTINGS_LANGUAGE",
+            "Value": "Язык"
+        },
+        {
+            "Key": "BACK",
+            "Value": "Назад"
+        }
+    ],
+    "SystemLanguage": 30
+}

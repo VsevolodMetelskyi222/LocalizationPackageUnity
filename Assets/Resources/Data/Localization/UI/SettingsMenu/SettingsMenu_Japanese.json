@@ -1,0 +1,25 @@
+{
+    "Lines": [
+        {
+            "Key": "SETTINGS_TITLE",
+            "Value": "設定"
+        },
+        {
+            "Key": "SETTINGS_RESOLUTION",
+            "Value": "解像度"
+        },
+        {
+            "Key": "SETTINGS_WINDOW_MODE",
+            "Value": "ウィンドウモード"
+        },
+        {
+            "Key": "SETTINGS_LANGUAGE",
+            "Value": "言語"
+        },
+        {
+            "Key": "BACK",
+            "Value": "戻る"
+        }
+    ],
+    "SystemLanguage": 22
+}

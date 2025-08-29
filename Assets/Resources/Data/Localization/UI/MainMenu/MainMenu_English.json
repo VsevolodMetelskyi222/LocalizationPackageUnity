@@ -1,0 +1,29 @@
+{
+    "Lines": [
+        {
+            "Key": "NEW_GAME",
+            "Value": "New Game"
+        },
+        {
+            "Key": "LOAD_GAME",
+            "Value": "Load Game"
+        },
+        {
+            "Key": "SAVE_GAME",
+            "Value": "Save Game"
+        },
+        {
+            "Key": "OPTIONS_MENU",
+            "Value": "Settings"
+        },
+        {
+            "Key": "CREDITS_MENU",
+            "Value": "Credits"
+        },
+        {
+            "Key": "EXIT_GAME",
+            "Value": "Exit"
+        }
+    ],
+    "SystemLanguage": 10
+}

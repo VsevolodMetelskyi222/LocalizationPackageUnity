@@ -1,0 +1,29 @@
+{
+    "Lines": [
+        {
+            "Key": "NEW_GAME",
+            "Value": "Нова гра"
+        },
+        {
+            "Key": "LOAD_GAME",
+            "Value": "Завантажити гру"
+        },
+        {
+            "Key": "SAVE_GAME",
+            "Value": "Зберегти гру"
+        },
+        {
+            "Key": "OPTIONS_MENU",
+            "Value": "Налаштування"
+        },
+        {
+            "Key": "CREDITS_MENU",
+            "Value": "Автори"
+        },
+        {
+            "Key": "EXIT_GAME",
+            "Value": "Вихід"
+        }
+    ],
+    "SystemLanguage": 38
+}

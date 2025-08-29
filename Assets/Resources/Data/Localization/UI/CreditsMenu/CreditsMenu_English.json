@@ -1,0 +1,17 @@
+{
+    "Lines": [
+        {
+            "Key": "CREDITS_TITLE",
+            "Value": "Credits"
+        },
+        {
+            "Key": "CREDITS_CREATORS",
+            "Value": ""
+        },
+        {
+            "Key": "BACK",
+            "Value": "Back"
+        }
+    ],
+    "SystemLanguage": 10
+}

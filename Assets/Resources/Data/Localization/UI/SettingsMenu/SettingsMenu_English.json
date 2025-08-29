@@ -1,0 +1,25 @@
+{
+    "Lines": [
+        {
+            "Key": "SETTINGS_TITLE",
+            "Value": "Settings"
+        },
+        {
+            "Key": "SETTINGS_RESOLUTION",
+            "Value": "Resolution"
+        },
+        {
+            "Key": "SETTINGS_WINDOW_MODE",
+            "Value": "Window mode"
+        },
+        {
+            "Key": "SETTINGS_LANGUAGE",
+            "Value": "Language"
+        },
+        {
+            "Key": "BACK",
+            "Value": "Back"
+        }
+    ],
+    "SystemLanguage": 10
+}
